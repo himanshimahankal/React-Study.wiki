@@ -1,5 +1,5 @@
 # Roadmap for React
 
 - [x] [Create React Project](./CreateApp)
-- [ ] Create Components
+- [x] [Create Components](./CreateComponents)
 - [ ] Create routing
